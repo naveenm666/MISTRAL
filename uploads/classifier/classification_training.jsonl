@@ -1,0 +1,6 @@
+{"text": "I love this product!", "labels": {"sentiment": "positive"}}
+{"text": "The game was amazing.", "labels": {"sentiment": "positive"}}
+{"text": "The new policy is controversial.", "labels": {"sentiment": "neutral"}}
+{"text": "I don't like the new design.", "labels": {"sentiment": "negative"}}
+{"text": "The team won the championship.", "labels": {"sentiment": "positive"}}
+{"text": "The economy is in a bad shape.", "labels": {"sentiment": "negative"}}

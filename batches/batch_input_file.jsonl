@@ -1,0 +1,4 @@
+{"custom_id": "1", "body": {"max_tokens": 50, "messages": [{"role": "user", "content": "What is the best French cheese?"}]}}
+{"custom_id": "2", "body": {"max_tokens": 50, "messages": [{"role": "user", "content": "What is the best French wine?"}]}}
+{"custom_id": "3", "body": {"max_tokens": 50, "messages": [{"role": "user", "content": "Who painted the Mona Lisa?"}]}}
+{"custom_id": "4", "body": {"max_tokens": 50, "messages": [{"role": "user", "content": "Explain the concept of quantum entanglement"}]}}
